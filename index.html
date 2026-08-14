@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>헨리 (Henry) — HRD Architect</title>
+  <title>헨리 (Henry) — AX 리더 · 비전공자 빌더</title>
+
+  <meta name="description" content="개발자가 아닙니다. 그래도 Claude Code로 사내 업무 시스템을 만들어 운영하고 있습니다. HRD 15년, 2026년 6월부터 AX 리더." />
+
+  <!-- Open Graph (링크 공유 시 미리보기) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="헨리 (Henry) — AX 리더 · 비전공자 빌더" />
+  <meta property="og:description" content="개발자가 아닙니다. 그래도 Claude Code로 사내 업무 시스템을 만들어 운영하고 있습니다." />
+  <meta property="og:locale" content="ko_KR" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -177,14 +185,15 @@
 
       <!-- Desktop Navigation -->
       <ul class="hidden md:flex gap-8 text-sm">
-        <li><a href="#about" class="hover:text-[#0071E3] transition-colors">About</a></li>
-        <li><a href="#skills" class="hover:text-[#0071E3] transition-colors">Skills</a></li>
-        <li><a href="#projects" class="hover:text-[#0071E3] transition-colors">Projects</a></li>
-        <li><a href="#contact" class="hover:text-[#0071E3] transition-colors">Contact</a></li>
+        <li><a href="#about" class="hover:text-[#0071E3] transition-colors">소개</a></li>
+        <li><a href="#built" class="hover:text-[#0071E3] transition-colors">만든 것</a></li>
+        <li><a href="#skills" class="hover:text-[#0071E3] transition-colors">역량</a></li>
+        <li><a href="#why" class="hover:text-[#0071E3] transition-colors">지원 동기</a></li>
+        <li><a href="#contact" class="hover:text-[#0071E3] transition-colors">연락</a></li>
       </ul>
 
       <!-- Mobile Menu Button -->
-      <button id="menu-btn" class="md:hidden w-8 h-8 flex flex-col justify-center items-center gap-1.5 focus:outline-none">
+      <button id="menu-btn" class="md:hidden w-8 h-8 flex flex-col justify-center items-center gap-1.5 focus:outline-none" aria-label="메뉴 열기">
         <span class="block w-6 h-0.5 bg-[#1D1D1D] transition-all" id="bar1"></span>
         <span class="block w-6 h-0.5 bg-[#1D1D1D] transition-all" id="bar2"></span>
         <span class="block w-6 h-0.5 bg-[#1D1D1D] transition-all" id="bar3"></span>
@@ -194,10 +203,11 @@
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-[#F5F5F7] border-b border-[#D5D5D7]">
       <ul class="flex flex-col gap-4 px-4 py-6 text-sm">
-        <li><a href="#about" class="hover:text-[#0071E3]">About</a></li>
-        <li><a href="#skills" class="hover:text-[#0071E3]">Skills</a></li>
-        <li><a href="#projects" class="hover:text-[#0071E3]">Projects</a></li>
-        <li><a href="#contact" class="hover:text-[#0071E3]">Contact</a></li>
+        <li><a href="#about" class="hover:text-[#0071E3]">소개</a></li>
+        <li><a href="#built" class="hover:text-[#0071E3]">만든 것</a></li>
+        <li><a href="#skills" class="hover:text-[#0071E3]">역량</a></li>
+        <li><a href="#why" class="hover:text-[#0071E3]">지원 동기</a></li>
+        <li><a href="#contact" class="hover:text-[#0071E3]">연락</a></li>
       </ul>
     </div>
   </nav>
@@ -230,7 +240,7 @@
     <div class="relative z-10 text-center px-4 md:px-6">
       <p class="text-[#555555] text-xs md:text-sm font-medium tracking-widest uppercase mb-4 opacity-0"
          style="animation: fadeInUp 0.6s 0.2s ease forwards;">
-        HRD Architect · 15+ years of experience
+        AX LEAD · HRD 15 YEARS · NON-DEVELOPER
       </p>
 
       <h1 class="text-5xl md:text-7xl lg:text-8xl font-bold text-[#1D1D1D] mb-4 opacity-0 leading-tight"
@@ -240,21 +250,29 @@
 
       <p class="text-lg md:text-xl text-[#555555] mb-2 opacity-0"
          style="animation: fadeInUp 0.6s 0.6s ease forwards;">
-        HRD Architect
+        HRD 15년 <span class="text-[#0071E3]">→</span> 2026년 6월부터 AX 리더
       </p>
 
-      <p class="text-base md:text-lg text-[#0071E3] italic mb-10 opacity-0"
+      <p class="text-base md:text-lg text-[#0071E3] italic mb-8 opacity-0"
          style="animation: fadeInUp 0.6s 0.8s ease forwards;">
-        "15년의 경험으로 사람과 조직을 설계합니다"
+        "개발자가 아닙니다. 그래도 직접 만들었습니다."
       </p>
+
+      <!-- Proof badge -->
+      <div class="opacity-0 mb-10" style="animation: fadeInUp 0.6s 0.9s ease forwards;">
+        <span class="inline-flex items-center gap-2 text-xs md:text-sm bg-[#A3A3F7]/10 border border-[#A3A3F7]/40 text-[#1D1D1D] rounded-full px-4 py-2">
+          <span class="pulse-dot text-[#A3A3F7]">●</span>
+          이 페이지도 Claude Code로 직접 만들어 배포했습니다
+        </span>
+      </div>
 
       <div class="flex flex-col sm:flex-row gap-4 justify-center opacity-0"
            style="animation: fadeInUp 0.6s 1.0s ease forwards;">
-        <a href="#projects" class="px-6 md:px-8 py-3 border border-[#0071E3] text-[#0071E3] rounded-lg font-medium hover:bg-[#0071E3] hover:text-white transition-all duration-200 hover:-translate-y-0.5">
-          View Projects
+        <a href="#built" class="px-6 md:px-8 py-3 border border-[#0071E3] text-[#0071E3] rounded-lg font-medium hover:bg-[#0071E3] hover:text-white transition-all duration-200 hover:-translate-y-0.5">
+          만든 것 보기
         </a>
-        <a href="#contact" class="px-6 md:px-8 py-3 border border-[#D5D5D7] text-[#1D1D1D] rounded-lg font-medium hover:border-[#0071E3] hover:text-[#0071E3] transition-all duration-200">
-          Contact
+        <a href="#why" class="px-6 md:px-8 py-3 border border-[#D5D5D7] text-[#1D1D1D] rounded-lg font-medium hover:border-[#0071E3] hover:text-[#0071E3] transition-all duration-200">
+          지원 동기
         </a>
       </div>
     </div>
@@ -273,131 +291,226 @@
       <!-- Section Label -->
       <div class="flex items-center gap-3 mb-12 reveal">
         <span class="text-[#0071E3] text-sm font-mono">01.</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">About Me</h2>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">사람을 키우다가, 도구를 만들게 됐습니다</h2>
         <div class="flex-1 h-px bg-[#D5D5D7] ml-4 hidden sm:block"></div>
       </div>
 
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <!-- Left: Bio Text -->
         <div class="space-y-4 text-[#555555] leading-relaxed reveal">
-          <p>안녕하세요! 저는 <span class="text-[#1D1D1D] font-medium">15년 이상의 HRD 분야 전문가</span>입니다.</p>
-          <p>인재 개발과 조직 학습을 전담하며, 최근에는 <span class="text-[#A3A3F7] font-medium">Claude Code</span>를 통해 업무 자동화와 생산성 향상에 빠져있습니다.</p>
-          <p>기술을 배우고 사람을 성장시키는 일에서 공통의 기쁨을 찾습니다.</p>
-          <div class="pt-2">
-            <a href="mailto:K3@gmail.com" class="inline-flex items-center gap-2 text-[#0071E3] hover:underline font-medium">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
-              </svg>
-              K3@gmail.com
-            </a>
-          </div>
+          <p>
+            <span class="text-[#1D1D1D] font-medium">15년간 HRD</span>에서 일했습니다.
+            교육을 설계하고, 역량 모델을 세우고, 사람이 조직에서 어떻게 성장하는지를 다뤄왔습니다.
+          </p>
+          <p>
+            <span class="text-[#1D1D1D] font-medium">2026년 6월, AX 리더로 업무가 바뀌었습니다.</span>
+            조직에 AI를 어떻게 들일 것인가가 제 일이 됐습니다.
+          </p>
+          <p>
+            개발을 배운 적은 없습니다. 그런데 맡고 보니, 남에게 설명하려면 제가 먼저 만들어봐야 했습니다.
+            그래서 Claude Code로 <span class="text-[#A3A3F7] font-medium">실제 업무에 쓰이는 시스템</span>을 하나씩 만들기 시작했습니다.
+          </p>
+          <p>
+            처음에는 인재개발 업무에만 썼습니다.
+            지금은 <span class="text-[#1D1D1D] font-medium">HR 전반과 전사 업무로 대상이 넓어졌습니다.</span>
+            제가 만든 것으로 동료들이 일하고 있습니다.
+          </p>
+          <p class="text-[#1D1D1D]">
+            사람을 키우는 일과 도구를 만드는 일은 다르지 않았습니다. 둘 다 <span class="font-medium">"어떻게 하면 더 잘 되게 할까"</span>였습니다.
+          </p>
         </div>
 
         <!-- Right: Highlight Cards -->
         <div class="grid grid-cols-2 gap-4">
           <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#0071E3]/50 transition-colors cursor-default">
-            <div class="text-2xl font-bold text-[#0071E3]">HRD</div>
-            <div class="text-sm text-[#555555] mt-1">전문 분야</div>
-          </div>
-          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#A3A3F7]/50 transition-colors cursor-default"
-               style="--delay: 0.1s;">
-            <div class="text-2xl font-bold text-[#A3A3F7]">15년+</div>
+            <div class="text-2xl font-bold text-[#0071E3]">15년</div>
             <div class="text-sm text-[#555555] mt-1">HRD 경력</div>
           </div>
-          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#3fb950]/50 transition-colors cursor-default"
-               style="--delay: 0.2s;">
-            <div class="text-2xl font-bold text-[#3fb950]">AI</div>
-            <div class="text-sm text-[#555555] mt-1">현재 관심사</div>
+          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#A3A3F7]/50 transition-colors cursor-default">
+            <div class="text-2xl font-bold text-[#A3A3F7]">2026.6</div>
+            <div class="text-sm text-[#555555] mt-1">AX 리더 전환</div>
           </div>
-          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#0071E3]/50 transition-colors cursor-default"
-               style="--delay: 0.3s;">
-            <div class="text-2xl font-bold text-[#1D1D1D]">∞</div>
-            <div class="text-sm text-[#555555] mt-1">성장 지향</div>
+          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#3fb950]/50 transition-colors cursor-default">
+            <div class="text-2xl font-bold text-[#3fb950]">비전공</div>
+            <div class="text-sm text-[#555555] mt-1">개발 교육 경험 없음</div>
+          </div>
+          <div class="reveal bg-white border border-[#D5D5D7] rounded-xl p-5 hover:border-[#0071E3]/50 transition-colors cursor-default">
+            <div class="text-2xl font-bold text-[#1D1D1D]">Claude</div>
+            <div class="text-sm text-[#555555] mt-1">유일하게 쓰는 개발 도구</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Built Section -->
+  <section id="built" class="py-20 md:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 md:px-6">
+      <!-- Section Label -->
+      <div class="flex items-center gap-3 mb-4 reveal">
+        <span class="text-[#0071E3] text-sm font-mono">02.</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">직접 만들어 쓰이고 있는 것들</h2>
+        <div class="flex-1 h-px bg-[#D5D5D7] ml-4 hidden sm:block"></div>
+      </div>
+      <p class="text-[#555555] mb-12 reveal leading-relaxed">
+        전부 Claude Code로 만들었습니다. 혼자 기획하고, 혼자 만들고, 혼자 배포했습니다.
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
+          <div class="h-1 card-accent-bar"></div>
+          <div class="p-6 flex flex-col h-full">
+            <span class="self-start text-xs font-mono text-[#3fb950] bg-[#3fb950]/10 px-2 py-0.5 rounded-full">운영 중</span>
+            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">사내 도서 프로그램 E2E 재설계 및 자동화</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4 flex-1">
+              도서 선정부터 자료 수집·정리, 안내문 제작, 발송, 이력 관리까지
+              담당자가 매번 수작업으로 이어 붙이던 전 과정을 하나의 시스템으로 다시 설계했습니다.
+              현재 실제 운영에 쓰이고 있습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">웹앱</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">프로세스 재설계</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
+          <div class="h-1 card-accent-bar"></div>
+          <div class="p-6 flex flex-col h-full">
+            <span class="self-start text-xs font-mono text-[#3fb950] bg-[#3fb950]/10 px-2 py-0.5 rounded-full">운영 중</span>
+            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">멘토링 프로그램 운영 시스템</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4 flex-1">
+              참가자 신청·매칭·사전과제 관리를 온라인으로 처리합니다.
+              정식 오픈해 실제 프로그램 운영에 사용 중입니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">웹앱</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">HRD 운영</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
+          <div class="h-1 card-accent-bar"></div>
+          <div class="p-6 flex flex-col h-full">
+            <span class="self-start text-xs font-mono text-[#555555] bg-[#D5D5D7]/50 px-2 py-0.5 rounded-full">기획 중</span>
+            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">업무 분석 에이전트 제작</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4 flex-1">
+              사내 임직원의 일하는 방식을 AX로 전환하기 위해, 현재 업무들을 분석하고 Workflow를 재설계하는 Agent를 기획 중입니다.
+              직원의 단순 반복 업무를 효율화해 더 고부가가치 업무에 집중할 수 있게 만드는 것이 목표입니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">에이전트</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">업무 분석</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">Workflow 재설계</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
+          <div class="h-1 card-accent-bar"></div>
+          <div class="p-6 flex flex-col h-full">
+            <span class="self-start text-xs font-mono text-[#0071E3] bg-[#0071E3]/10 px-2 py-0.5 rounded-full">실제 행사 사용</span>
+            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">리더 대상 AX 발표 웹앱</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4 flex-1">
+              발표 자료를 슬라이드가 아닌 웹앱으로 만들어 실제 행사에서 사용했습니다.
+              AX를 설명하는 자리에서, 설명 도구 자체를 AI로 만들어 썼습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">웹앱</span>
+              <span class="text-xs bg-[#F5F5F7] text-[#555555] px-2 py-0.5 rounded">발표</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5: this page -->
+        <article class="reveal group bg-[#F5F5F7] border border-[#A3A3F7]/40 rounded-2xl overflow-hidden hover:border-[#A3A3F7] hover:-translate-y-1 transition-all duration-300">
+          <div class="h-1 card-accent-bar"></div>
+          <div class="p-6 flex flex-col h-full">
+            <span class="self-start text-xs font-mono text-[#A3A3F7] bg-[#A3A3F7]/15 px-2 py-0.5 rounded-full">지금 보고 계신 것</span>
+            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2">이 페이지</h3>
+            <p class="text-sm text-[#555555] leading-relaxed mb-4 flex-1">
+              디자인부터 배포까지 전부 Claude Code로 했습니다.
+              가장 확실한 증거라서 목록에 넣었습니다.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
+              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">HTML</span>
+              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">직접 배포</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Why no links -->
+      <div class="mt-10 reveal">
+        <div class="flex items-start gap-3 bg-[#F5F5F7] border border-[#D5D5D7] rounded-xl px-5 py-4">
+          <svg class="w-5 h-5 text-[#555555] shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+          </svg>
+          <p class="text-sm text-[#555555] leading-relaxed">
+            <span class="text-[#1D1D1D] font-medium">접속 링크를 걸지 않은 이유</span> —
+            사내 업무용으로 개발 완료했거나 개발 중인 시스템으로, 별도 링크는 연결하지 않은 점 참고 바랍니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Skills Section -->
-  <section id="skills" class="py-20 md:py-24 bg-white">
+  <section id="skills" class="py-20 md:py-24 bg-[#F5F5F7]">
     <div class="max-w-6xl mx-auto px-4 md:px-6">
       <!-- Section Label -->
       <div class="flex items-center gap-3 mb-12 reveal">
-        <span class="text-[#0071E3] text-sm font-mono">02.</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">Skills & Tools</h2>
+        <span class="text-[#0071E3] text-sm font-mono">03.</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">할 수 있는 것</h2>
         <div class="flex-1 h-px bg-[#D5D5D7] ml-4 hidden sm:block"></div>
       </div>
 
-      <!-- Productivity Stack -->
-      <div class="mb-12">
-        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">Professional Toolkit</p>
-        <div class="flex flex-wrap gap-3">
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">📊</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">Excel</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">📑</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">PowerPoint</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">📝</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">Word</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">📧</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">Outlook</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">💬</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">Teams</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#0071E3] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">🗂</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">SharePoint</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Currently Exploring -->
-      <div class="mb-12">
-        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">Currently Exploring</p>
+      <!-- Currently Building -->
+      <div class="mb-10">
+        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">AI 역량 · 지금 쓰고 있는 것</p>
         <div class="flex flex-wrap gap-3">
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#A3A3F7]/40 rounded-full px-4 py-2 hover:border-[#A3A3F7] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
             <span class="text-lg">🤖</span>
             <span class="text-sm text-[#1D1D1D] font-medium">Claude Code</span>
-            <span class="text-[10px] bg-[#A3A3F7]/20 text-[#A3A3F7] px-1.5 py-0.5 rounded-full font-mono pulse-dot">● ACTIVE</span>
+            <span class="text-[10px] bg-[#A3A3F7]/20 text-[#A3A3F7] px-1.5 py-0.5 rounded-full font-mono pulse-dot">● 매일</span>
           </div>
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#A3A3F7] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">🧠</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">AI Productivity</span>
+            <span class="text-lg">🧩</span>
+            <span class="text-sm text-[#1D1D1D] font-medium">M365 Copilot</span>
           </div>
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#A3A3F7] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-lg">✨</span>
-            <span class="text-sm text-[#1D1D1D] font-medium">Prompt Engineering</span>
+            <span class="text-lg">🗣</span>
+            <span class="text-sm text-[#1D1D1D] font-medium">프롬프트 설계</span>
+          </div>
+          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#A3A3F7] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
+            <span class="text-lg">🚀</span>
+            <span class="text-sm text-[#1D1D1D] font-medium">웹앱 배포</span>
+          </div>
+          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#A3A3F7] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
+            <span class="text-lg">⚙️</span>
+            <span class="text-sm text-[#1D1D1D] font-medium">업무 자동화 설계</span>
           </div>
         </div>
       </div>
 
       <!-- HRD Competencies -->
-      <div>
-        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">HRD Competencies</p>
+      <div class="mb-10">
+        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">HRD 역량 · 15년간 쌓은 것</p>
         <div class="flex flex-wrap gap-3">
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
             <span class="text-sm text-[#1D1D1D] font-medium">교육 설계</span>
           </div>
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-sm text-[#1D1D1D] font-medium">역량 모델링</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-sm text-[#1D1D1D] font-medium">직무 분석</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-sm text-[#1D1D1D] font-medium">성과 관리</span>
-          </div>
-          <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
-            <span class="text-sm text-[#1D1D1D] font-medium">온보딩 설계</span>
+            <span class="text-sm text-[#1D1D1D] font-medium">직무 분석 · 역량 모델링</span>
           </div>
           <div class="skill-pill reveal flex items-center gap-2 bg-white border border-[#D5D5D7] rounded-full px-4 py-2 hover:border-[#3fb950] hover:-translate-y-0.5 transition-all duration-200 cursor-default">
             <span class="text-sm text-[#1D1D1D] font-medium">조직개발 (OD)</span>
@@ -407,129 +520,72 @@
           </div>
         </div>
       </div>
+
+      <!-- Office tools -->
+      <div>
+        <p class="text-xs font-mono text-[#555555] uppercase tracking-widest mb-4">기본 업무 도구</p>
+        <p class="text-sm text-[#555555] reveal">MS Office</p>
+      </div>
+
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="py-20 md:py-24 bg-[#F5F5F7]">
-    <div class="max-w-6xl mx-auto px-4 md:px-6">
+  <!-- Why This Course Section -->
+  <section id="why" class="py-20 md:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 md:px-6">
       <!-- Section Label -->
-      <div class="flex items-center gap-3 mb-12 reveal">
-        <span class="text-[#0071E3] text-sm font-mono">03.</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">Projects</h2>
+      <div class="flex items-center gap-3 mb-6 reveal">
+        <span class="text-[#0071E3] text-sm font-mono">04.</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">이 과정을 신청한 이유</h2>
         <div class="flex-1 h-px bg-[#D5D5D7] ml-4 hidden sm:block"></div>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Project Card 1 -->
-        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
-          <div class="h-1 card-accent-bar"></div>
-          <div class="p-6">
-            <span class="text-xs font-mono text-[#0071E3] bg-[#0071E3]/10 px-2 py-0.5 rounded-full">Claude Code Project</span>
-            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">나의 버킷 리스트</h3>
-            <p class="text-sm text-[#555555] leading-relaxed mb-4">인생 목표를 시각화하는 인터랙티브 웹앱. 모던한 UI와 부드러운 애니메이션으로 제작되었습니다.</p>
-            <div class="flex flex-wrap gap-2 mb-5">
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">HTML</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Tailwind</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
-            </div>
-            <div class="flex gap-3 pt-4 border-t border-[#D5D5D7]">
-              <a href="#" class="text-sm text-[#0071E3] hover:underline font-medium flex items-center gap-1">View Project <span>→</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project Card 2 -->
-        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
-          <div class="h-1 card-accent-bar"></div>
-          <div class="p-6">
-            <span class="text-xs font-mono text-[#555555] bg-[#D5D5D7]/50 px-2 py-0.5 rounded-full">HRD Initiative</span>
-            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">HRD 온보딩 가이드</h3>
-            <p class="text-sm text-[#555555] leading-relaxed mb-4">신입사원을 위한 종합 온보딩 커리큘럼 설계. 교육 목표, 일정, 평가 방법 포함.</p>
-            <div class="flex flex-wrap gap-2 mb-5">
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">PowerPoint</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Excel</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">HRD</span>
-            </div>
-            <div class="flex gap-3 pt-4 border-t border-[#D5D5D7]">
-              <a href="#" class="text-sm text-[#0071E3] hover:underline font-medium flex items-center gap-1">View Project <span>→</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project Card 3 -->
-        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
-          <div class="h-1 card-accent-bar"></div>
-          <div class="p-6">
-            <span class="text-xs font-mono text-[#555555] bg-[#D5D5D7]/50 px-2 py-0.5 rounded-full">HRD Initiative</span>
-            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">직무역량 모델링</h3>
-            <p class="text-sm text-[#555555] leading-relaxed mb-4">부서별 핵심 역량 프레임워크 수립. 직무 분석 및 성과와의 연계.</p>
-            <div class="flex flex-wrap gap-2 mb-5">
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Excel</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Word</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">HRD</span>
-            </div>
-            <div class="flex gap-3 pt-4 border-t border-[#D5D5D7]">
-              <a href="#" class="text-sm text-[#0071E3] hover:underline font-medium flex items-center gap-1">View Project <span>→</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project Card 4 -->
-        <article class="reveal group bg-white border border-[#D5D5D7] rounded-2xl overflow-hidden hover:border-[#0071E3]/60 hover:-translate-y-1 hover:shadow-[0_16px_48px_rgba(0,113,227,0.15)] transition-all duration-300">
-          <div class="h-1 card-accent-bar"></div>
-          <div class="p-6">
-            <span class="text-xs font-mono text-[#A3A3F7] bg-[#A3A3F7]/10 px-2 py-0.5 rounded-full">
-              <span class="pulse-dot inline-block mr-1">●</span>In Progress
-            </span>
-            <h3 class="text-lg font-bold text-[#1D1D1D] mt-3 mb-2 group-hover:text-[#0071E3] transition-colors">Claude Code 실험실</h3>
-            <p class="text-sm text-[#555555] leading-relaxed mb-4">AI 도구를 활용한 업무 자동화 탐구. 생산성 향상 사례 및 인사이트 발견.</p>
-            <div class="flex flex-wrap gap-2 mb-5">
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Claude Code</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">HTML</span>
-              <span class="text-xs bg-white text-[#555555] px-2 py-0.5 rounded">Automation</span>
-            </div>
-            <div class="flex gap-3 pt-4 border-t border-[#D5D5D7]">
-              <a href="#" class="text-sm text-[#0071E3] hover:underline font-medium flex items-center gap-1">Coming Soon <span>→</span></a>
-            </div>
-          </div>
-        </article>
+      <div class="reveal border-l-2 border-[#0071E3] pl-6 md:pl-8 space-y-5 text-[#555555] leading-relaxed">
+        <p>
+          Claude 공식 자격 <span class="text-[#1D1D1D] font-medium">CCA-F</span>를 준비하려고 합니다.
+        </p>
+        <p>
+          지금까지는 필요할 때마다 Claude에게 물어가며 만들어 왔습니다.
+          결과물은 실제로 돌아가고 회사에서 쓰이고 있지만,
+          <span class="text-[#1D1D1D] font-medium">제가 제대로 알고 하는 것인지 확인할 기준이 없습니다.</span>
+        </p>
+        <p>
+          이 수업에서 <span class="text-[#1D1D1D] font-medium">제 출발점에 맞는 학습 지도를 그리고 싶습니다.</span>
+          2026년 6월부터 AX 리더를 맡고 있어, 배운 것을 조직에 전하는 것까지가 제 일입니다.
+          계획을 세우는 데서 끝내지 않고 실제 응시까지 가겠습니다.
+        </p>
       </div>
     </div>
   </section>
 
   <!-- Contact Section -->
-  <section id="contact" class="py-20 md:py-24 bg-white">
+  <section id="contact" class="py-20 md:py-24 bg-[#F5F5F7]">
     <div class="max-w-2xl mx-auto px-4 md:px-6 text-center">
       <!-- Section Label -->
       <div class="flex items-center gap-3 justify-center mb-12 reveal">
-        <span class="text-[#0071E3] text-sm font-mono">04.</span>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">Get In Touch</h2>
+        <span class="text-[#0071E3] text-sm font-mono">05.</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-[#1D1D1D]">연락처</h2>
       </div>
 
       <p class="text-[#555555] text-lg mb-10 leading-relaxed reveal">
-        HRD, 조직개발, AI 협업, 또는 그냥 Claude Code 얘기라도 — 언제든지 연락주세요.
+        확인이 필요한 부분이 있으시면 언제든 연락 주세요.
       </p>
 
-      <!-- CTA Button -->
-      <a href="mailto:K3@gmail.com"
-         class="reveal inline-flex items-center gap-3 px-8 md:px-10 py-4 bg-transparent border-2 border-[#0071E3] text-[#0071E3] rounded-xl text-lg font-medium hover:bg-[#0071E3] hover:text-white transition-all duration-300 hover:shadow-[0_0_32px_rgba(0,113,227,0.25)] hover:-translate-y-0.5 group">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <!-- Email -->
+      <div class="reveal inline-flex items-center gap-3 text-lg md:text-xl text-[#1D1D1D] font-medium cursor-default">
+        <svg class="w-5 h-5 text-[#888888]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
         </svg>
-        K3@gmail.com
-        <span class="group-hover:translate-x-1 transition-transform">→</span>
-      </a>
-
-      <p class="text-[#555555] text-sm mt-8 reveal">이메일로 바로 연결됩니다</p>
+        mskwon333@gmail.com
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="py-8 bg-[#F5F5F7] border-t border-[#D5D5D7] text-center">
+  <footer class="py-8 bg-white border-t border-[#D5D5D7] text-center">
     <p class="text-[#555555] text-sm">
-      © 2026 헨리 (Henry) · Made with
-      <span class="text-[#A3A3F7]">Claude Code</span>
+      © 2026 헨리 (Henry) · 이 페이지는
+      <span class="text-[#A3A3F7] font-medium">Claude Code</span>로 직접 만들었습니다
     </p>
   </footer>
 
